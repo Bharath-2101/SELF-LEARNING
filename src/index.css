@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-container: #000000;
+  --color-card: #0d0d0d;
+  --color-button: #1a1a1a;
+  --color-text: #f2f2f2;
+  --color-text-muted: #b3b3b3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-container);
+}
