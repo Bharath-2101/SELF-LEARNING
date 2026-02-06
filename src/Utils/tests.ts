@@ -14,7 +14,7 @@ const sumOfSingleDigits = () => {
 };
 
 const cubes = () => {
-  const num = Math.floor(Math.random() * 16) + 1;
+  const num = Math.floor(Math.random() * 20) + 1;
   const question = `What is ${num} cubed (${num}³)?`;
   const answer = num ** 3;
   return { question, answer };
